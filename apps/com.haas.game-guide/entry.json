@@ -1,0 +1,16 @@
+{
+  "id": "com.haas.game-guide",
+  "name": "Game Guide",
+  "publisher": {
+    "name": "Haas",
+    "url": "https://github.com/alex-de-haas"
+  },
+  "category": "Games",
+  "license": "MIT",
+  "tags": [
+    "voice",
+    "walkthrough",
+    "spoiler-free"
+  ],
+  "feedsUrl": "https://raw.githubusercontent.com/alex-de-haas/game-guide/main/feeds.json"
+}
