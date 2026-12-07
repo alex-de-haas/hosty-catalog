@@ -12,5 +12,6 @@
     "walkthrough",
     "spoiler-free"
   ],
-  "feedsUrl": "https://raw.githubusercontent.com/alex-de-haas/game-guide/main/feeds.json"
+  "feedsUrl": "https://raw.githubusercontent.com/alex-de-haas/game-guide/app-releases/apps/com.haas.game-guide/feeds.json",
+  "signerIdentity": "github.com/alex-de-haas/game-guide"
 }
