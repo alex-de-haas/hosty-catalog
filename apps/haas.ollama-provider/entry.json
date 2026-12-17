@@ -1,0 +1,24 @@
+{
+  "id": "haas.ollama-provider",
+  "name": "Ollama Provider",
+  "publisher": {
+    "name": "Haas",
+    "url": "https://github.com/alex-de-haas",
+    "email": "a.zayats@outlook.com"
+  },
+  "category": "AI",
+  "license": "MIT",
+  "tags": [
+    "ai",
+    "agent",
+    "ollama",
+    "local",
+    "rust",
+    "first-party"
+  ],
+  "display": {
+    "summary": "Connect to a running Ollama server for local model chat, Core tools and approved edits in leased worktrees. Requires Git and Node.js 22+."
+  },
+  "feedsUrl": "https://raw.githubusercontent.com/alex-de-haas/harness/main/feeds/ollama-provider/feeds.json",
+  "signerIdentity": "github.com/alex-de-haas/harness"
+}
