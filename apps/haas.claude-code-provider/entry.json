@@ -1,0 +1,25 @@
+{
+  "id": "haas.claude-code-provider",
+  "name": "Claude Code Provider",
+  "publisher": {
+    "name": "Haas",
+    "url": "https://github.com/alex-de-haas",
+    "email": "a.zayats@outlook.com"
+  },
+  "category": "AI",
+  "license": "MIT",
+  "tags": [
+    "ai",
+    "agent",
+    "claude",
+    "anthropic",
+    "local",
+    "rust",
+    "first-party"
+  ],
+  "display": {
+    "summary": "Run the installed Claude Code CLI with separate connections and command approvals. Requires Claude Code, Git and Node.js 22+."
+  },
+  "feedsUrl": "https://raw.githubusercontent.com/alex-de-haas/harness/main/feeds/claude-code-provider/feeds.json",
+  "signerIdentity": "github.com/alex-de-haas/harness"
+}
