@@ -1,0 +1,26 @@
+{
+  "id": "haas.harness",
+  "name": "Harness",
+  "publisher": {
+    "name": "Haas",
+    "url": "https://github.com/alex-de-haas",
+    "email": "a.zayats@outlook.com"
+  },
+  "category": "AI",
+  "license": "MIT",
+  "tags": [
+    "ai",
+    "agent",
+    "assistant",
+    "chat",
+    "workspaces",
+    "rust",
+    "first-party"
+  ],
+  "display": {
+    "summary": "Chat with installed agents, review changes and manage workspaces in one place. This Rust edition runs in Docker and requires a host administrator account and an agent provider.",
+    "icon": "assets/icon.svg"
+  },
+  "feedsUrl": "https://raw.githubusercontent.com/alex-de-haas/harness/preview/apps/harness/feeds.json",
+  "signerIdentity": "github.com/alex-de-haas/harness"
+}

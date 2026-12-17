@@ -1,0 +1,25 @@
+{
+  "id": "haas.codex-provider",
+  "name": "Codex Provider",
+  "publisher": {
+    "name": "Haas",
+    "url": "https://github.com/alex-de-haas",
+    "email": "a.zayats@outlook.com"
+  },
+  "category": "AI",
+  "license": "MIT",
+  "tags": [
+    "ai",
+    "agent",
+    "codex",
+    "openai",
+    "local",
+    "rust",
+    "first-party"
+  ],
+  "display": {
+    "summary": "Run Codex CLI locally with ChatGPT or an OpenAI API key. This Rust provider supports per-connection approvals and optional API voice tools. Requires Codex CLI, Git and Node.js 22+."
+  },
+  "feedsUrl": "https://raw.githubusercontent.com/alex-de-haas/harness/main/feeds/codex-provider/feeds.json",
+  "signerIdentity": "github.com/alex-de-haas/harness"
+}
