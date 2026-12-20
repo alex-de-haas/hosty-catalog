@@ -1,0 +1,21 @@
+{
+  "id": "haas.mockups",
+  "name": "Mockups",
+  "publisher": {
+    "name": "Haas",
+    "url": "https://github.com/alex-de-haas"
+  },
+  "category": "Developer Tools",
+  "license": "MIT",
+  "tags": [
+    "prototyping",
+    "design",
+    "ui",
+    "mcp"
+  ],
+  "display": {
+    "summary": "Try interactive UI prototypes, compare screen states and revisit saved versions from your Hosty chats."
+  },
+  "feedsUrl": "https://raw.githubusercontent.com/alex-de-haas/mockups/app-releases/apps/haas.mockups/feeds.json",
+  "signerIdentity": "github.com/alex-de-haas/mockups"
+}
